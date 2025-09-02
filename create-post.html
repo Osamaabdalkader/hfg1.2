@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>إنشاء إعلان</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-container">
+            <h1>إنشاء إعلان جديد</h1>
+            <nav>
+                <a href="index.html">الصفحة الرئيسية</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="form-container">
+            <form id="post-form">
+                <input type="text" id="post-title" placeholder="عنوان المنتج" required>
+                <textarea id="post-description" placeholder="وصف المنتج" required></textarea>
+                <input type="text" id="post-location" placeholder="الموقع" required>
+                <input type="number" id="post-price" placeholder="السعر" required>
+                <input type="file" id="post-image" accept="image/*" required>
+                <button type="submit">نشر الإعلان</button>
+            </form>
+        </div>
+    </main>
+
+    <script type="module" src="create-post.js"></script>
+</body>
+</html>
